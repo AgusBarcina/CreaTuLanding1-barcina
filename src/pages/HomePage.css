@@ -1,0 +1,16 @@
+.HomePage {
+    width: 300px;   
+  height: auto;
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-wrap: wrap;   /* permite que pasen a la siguiente línea si no caben */
+  justify-content: center; /* centra en línea horizontal */
+  gap: 20px; /* espacio entre tarjetas */
+};
+.imgOferta{
+display: flex;
+  justify-content: center;
+}

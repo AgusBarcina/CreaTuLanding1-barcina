@@ -8,7 +8,6 @@ header {
   position: fixed;
   top: 0;
   width: 100%;
-  z-index: 9999; /* asegura que esté por encima de otros elementos */
   background-color: white; /* para que no se vea transparente */
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
